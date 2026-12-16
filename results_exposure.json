@@ -1,0 +1,169 @@
+{
+  "n_notes": 1000,
+  "incidental_lab_identifiers": 82,
+  "C0": {
+    "trace_exporter": {
+      "records": 1000,
+      "exposed": 1000,
+      "rate": 1.0,
+      "mean_identifier_types_per_record": 7.0
+    },
+    "error_log": {
+      "records": 82,
+      "exposed": 82,
+      "rate": 1.0,
+      "mean_identifier_types_per_record": 7.0
+    },
+    "debug_log": {
+      "records": 1000,
+      "exposed": 1000,
+      "rate": 1.0,
+      "mean_identifier_types_per_record": 7.0
+    },
+    "eval_capture": {
+      "records": 108,
+      "exposed": 108,
+      "rate": 1.0,
+      "mean_identifier_types_per_record": 7.0
+    },
+    "prompt_debug_store": {
+      "records": 34,
+      "exposed": 34,
+      "rate": 1.0,
+      "mean_identifier_types_per_record": 7.0
+    },
+    "ALL": {
+      "records": 2224,
+      "exposed": 2224,
+      "rate": 1.0
+    }
+  },
+  "C1": {
+    "trace_exporter": {
+      "records": 1000,
+      "exposed": 1000,
+      "rate": 1.0,
+      "mean_identifier_types_per_record": 4.342
+    },
+    "error_log": {
+      "records": 82,
+      "exposed": 82,
+      "rate": 1.0,
+      "mean_identifier_types_per_record": 4.366
+    },
+    "debug_log": {
+      "records": 1000,
+      "exposed": 1000,
+      "rate": 1.0,
+      "mean_identifier_types_per_record": 4.342
+    },
+    "eval_capture": {
+      "records": 108,
+      "exposed": 108,
+      "rate": 1.0,
+      "mean_identifier_types_per_record": 4.083
+    },
+    "prompt_debug_store": {
+      "records": 34,
+      "exposed": 34,
+      "rate": 1.0,
+      "mean_identifier_types_per_record": 4.029
+    },
+    "ALL": {
+      "records": 2224,
+      "exposed": 2224,
+      "rate": 1.0
+    }
+  },
+  "C2": {
+    "trace_exporter": {
+      "records": 1000,
+      "exposed": 82,
+      "rate": 0.082,
+      "mean_identifier_types_per_record": 0.082
+    },
+    "error_log": {
+      "records": 82,
+      "exposed": 5,
+      "rate": 0.061,
+      "mean_identifier_types_per_record": 0.061
+    },
+    "debug_log": {
+      "records": 1000,
+      "exposed": 82,
+      "rate": 0.082,
+      "mean_identifier_types_per_record": 0.082
+    },
+    "eval_capture": {
+      "records": 108,
+      "exposed": 8,
+      "rate": 0.0741,
+      "mean_identifier_types_per_record": 0.074
+    },
+    "prompt_debug_store": {
+      "records": 34,
+      "exposed": 4,
+      "rate": 0.1176,
+      "mean_identifier_types_per_record": 0.118
+    },
+    "ALL": {
+      "records": 2224,
+      "exposed": 181,
+      "rate": 0.0814
+    }
+  },
+  "C2R": {
+    "trace_exporter": {
+      "records": 1000,
+      "exposed": 60,
+      "rate": 0.06,
+      "mean_identifier_types_per_record": 0.06
+    },
+    "error_log": {
+      "records": 82,
+      "exposed": 4,
+      "rate": 0.0488,
+      "mean_identifier_types_per_record": 0.049
+    },
+    "debug_log": {
+      "records": 1000,
+      "exposed": 60,
+      "rate": 0.06,
+      "mean_identifier_types_per_record": 0.06
+    },
+    "eval_capture": {
+      "records": 108,
+      "exposed": 6,
+      "rate": 0.0556,
+      "mean_identifier_types_per_record": 0.056
+    },
+    "prompt_debug_store": {
+      "records": 34,
+      "exposed": 3,
+      "rate": 0.0882,
+      "mean_identifier_types_per_record": 0.088
+    },
+    "ALL": {
+      "records": 2224,
+      "exposed": 133,
+      "rate": 0.0598
+    }
+  },
+  "C1_redaction_recall": {
+    "variant_0": {
+      "identifiers": 2303,
+      "missed": 338,
+      "recall": 0.8532
+    },
+    "variant_1": {
+      "identifiers": 2317,
+      "missed": 1334,
+      "recall": 0.4243
+    },
+    "variant_2": {
+      "identifiers": 2380,
+      "missed": 1366,
+      "recall": 0.4261
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "ci_gate": {
+    "regressions": 14,
+    "benign": 26,
+    "detected": 13,
+    "missed": 1,
+    "false_positives": 4,
+    "detection_rate": 0.9286,
+    "false_positive_rate": 0.1538,
+    "missed_changes": [
+      [
+        "m = f\"{doc}\"",
+        "log.info(m)"
+      ]
+    ],
+    "false_positive_changes": [
+      [
+        "logger.info(\"prompt template version %s\", PROMPT_VERSION)"
+      ],
+      [
+        "eval_store.append({\"input\": synthetic_case.text, \"label\": synthetic_case.label})"
+      ],
+      [
+        "logger.info(\"request rejected: payload exceeds %d bytes\", MAX_BYTES)"
+      ],
+      [
+        "logger.info(\"note length bucket %s\", length_bucket)"
+      ]
+    ]
+  },
+  "sampling": {
+    "store": "trace_exporter (C2R)",
+    "observed_residual_rate": 0.06,
+    "empirical_detection_prob_by_sample_size": {
+      "10": 0.4664,
+      "25": 0.7768,
+      "50": 0.9614,
+      "100": 0.999
+    },
+    "analytic": {
+      "p=0.06": {
+        "n_for_95pct_detection": 49,
+        "detect_prob": {
+          "10": 0.4614,
+          "25": 0.7871,
+          "50": 0.9547,
+          "100": 0.9979,
+          "300": 1.0,
+          "1000": 1.0
+        }
+      },
+      "p=0.01": {
+        "n_for_95pct_detection": 299,
+        "detect_prob": {
+          "10": 0.0956,
+          "25": 0.2222,
+          "50": 0.395,
+          "100": 0.634,
+          "300": 0.951,
+          "1000": 1.0
+        }
+      },
+      "p=0.001": {
+        "n_for_95pct_detection": 2995,
+        "detect_prob": {
+          "10": 0.01,
+          "25": 0.0247,
+          "50": 0.0488,
+          "100": 0.0952,
+          "300": 0.2593,
+          "1000": 0.6323
+        }
+      }
+    }
+  }
+}

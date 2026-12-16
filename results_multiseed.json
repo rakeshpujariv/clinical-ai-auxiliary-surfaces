@@ -1,0 +1,290 @@
+{
+  "seeds": [
+    20261205,
+    20261306,
+    20261407,
+    20261508,
+    20261609,
+    20261710,
+    20261811,
+    20261912,
+    20262013,
+    20262114
+  ],
+  "n_notes_per_seed": 1000,
+  "exposure_rate": {
+    "C0": {
+      "trace_exporter": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      },
+      "error_log": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      },
+      "debug_log": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      },
+      "eval_capture": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      },
+      "prompt_debug_store": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      },
+      "ALL": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      }
+    },
+    "C1": {
+      "trace_exporter": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      },
+      "error_log": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      },
+      "debug_log": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      },
+      "eval_capture": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      },
+      "prompt_debug_store": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      },
+      "ALL": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      }
+    },
+    "C1L": {
+      "trace_exporter": {
+        "mean": 0.966,
+        "sd": 0.0059,
+        "ci_low": 0.9618,
+        "ci_high": 0.9702
+      },
+      "error_log": {
+        "mean": 0.9703,
+        "sd": 0.0147,
+        "ci_low": 0.9598,
+        "ci_high": 0.9808
+      },
+      "debug_log": {
+        "mean": 0.9659,
+        "sd": 0.0057,
+        "ci_low": 0.9618,
+        "ci_high": 0.97
+      },
+      "eval_capture": {
+        "mean": 0.9877,
+        "sd": 0.0106,
+        "ci_low": 0.9802,
+        "ci_high": 0.9953
+      },
+      "prompt_debug_store": {
+        "mean": 0.9669,
+        "sd": 0.0128,
+        "ci_low": 0.9577,
+        "ci_high": 0.976
+      },
+      "ALL": {
+        "mean": 0.9671,
+        "sd": 0.0054,
+        "ci_low": 0.9632,
+        "ci_high": 0.9709
+      }
+    },
+    "C2": {
+      "trace_exporter": {
+        "mean": 0.0791,
+        "sd": 0.0102,
+        "ci_low": 0.0718,
+        "ci_high": 0.0864
+      },
+      "error_log": {
+        "mean": 0.0866,
+        "sd": 0.0314,
+        "ci_low": 0.0642,
+        "ci_high": 0.1091
+      },
+      "debug_log": {
+        "mean": 0.0791,
+        "sd": 0.0102,
+        "ci_low": 0.0718,
+        "ci_high": 0.0864
+      },
+      "eval_capture": {
+        "mean": 0.0825,
+        "sd": 0.0207,
+        "ci_low": 0.0677,
+        "ci_high": 0.0973
+      },
+      "prompt_debug_store": {
+        "mean": 0.072,
+        "sd": 0.0389,
+        "ci_low": 0.0441,
+        "ci_high": 0.0998
+      },
+      "ALL": {
+        "mean": 0.0793,
+        "sd": 0.0105,
+        "ci_low": 0.0718,
+        "ci_high": 0.0868
+      }
+    },
+    "C2R": {
+      "trace_exporter": {
+        "mean": 0.0624,
+        "sd": 0.0108,
+        "ci_low": 0.0547,
+        "ci_high": 0.0701
+      },
+      "error_log": {
+        "mean": 0.0716,
+        "sd": 0.0259,
+        "ci_low": 0.0531,
+        "ci_high": 0.0901
+      },
+      "debug_log": {
+        "mean": 0.0624,
+        "sd": 0.0108,
+        "ci_low": 0.0547,
+        "ci_high": 0.0701
+      },
+      "eval_capture": {
+        "mean": 0.0633,
+        "sd": 0.0225,
+        "ci_low": 0.0473,
+        "ci_high": 0.0794
+      },
+      "prompt_debug_store": {
+        "mean": 0.0604,
+        "sd": 0.0294,
+        "ci_low": 0.0393,
+        "ci_high": 0.0814
+      },
+      "ALL": {
+        "mean": 0.0627,
+        "sd": 0.0106,
+        "ci_low": 0.0551,
+        "ci_high": 0.0703
+      }
+    },
+    "C2L": {
+      "trace_exporter": {
+        "mean": 0.01,
+        "sd": 0.0033,
+        "ci_low": 0.0077,
+        "ci_high": 0.0123
+      },
+      "error_log": {
+        "mean": 0.0114,
+        "sd": 0.0134,
+        "ci_low": 0.0018,
+        "ci_high": 0.021
+      },
+      "debug_log": {
+        "mean": 0.0099,
+        "sd": 0.0031,
+        "ci_low": 0.0077,
+        "ci_high": 0.0121
+      },
+      "eval_capture": {
+        "mean": 0.0154,
+        "sd": 0.01,
+        "ci_low": 0.0082,
+        "ci_high": 0.0225
+      },
+      "prompt_debug_store": {
+        "mean": 0.0112,
+        "sd": 0.0098,
+        "ci_low": 0.0042,
+        "ci_high": 0.0182
+      },
+      "ALL": {
+        "mean": 0.0102,
+        "sd": 0.0034,
+        "ci_low": 0.0078,
+        "ci_high": 0.0127
+      }
+    }
+  },
+  "mean_identifier_types": {
+    "C0": {
+      "mean": 7.0,
+      "sd": 0.0,
+      "ci_low": 7.0,
+      "ci_high": 7.0
+    },
+    "C1": {
+      "mean": 4.3245,
+      "sd": 0.0303,
+      "ci_low": 4.3028,
+      "ci_high": 4.3461
+    },
+    "C1L": {
+      "mean": 2.091,
+      "sd": 0.0286,
+      "ci_low": 2.0705,
+      "ci_high": 2.1114
+    },
+    "C2": {
+      "mean": 0.0793,
+      "sd": 0.0104,
+      "ci_low": 0.0719,
+      "ci_high": 0.0868
+    },
+    "C2R": {
+      "mean": 0.0627,
+      "sd": 0.0106,
+      "ci_low": 0.0551,
+      "ci_high": 0.0703
+    },
+    "C2L": {
+      "mean": 0.0103,
+      "sd": 0.0034,
+      "ci_low": 0.0078,
+      "ci_high": 0.0127
+    }
+  },
+  "learned_redactor_identifier_recall": {
+    "mean": 0.748,
+    "sd": 0.0039,
+    "ci_low": 0.7452,
+    "ci_high": 0.7508
+  },
+  "redactor": "Presidio analyzer+anonymizer, spaCy en_core_web_sm, default recognizers"
+}
